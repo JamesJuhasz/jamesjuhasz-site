@@ -97,7 +97,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:10.898Z"
+      "scrapedAt": "2026-12-01T04:01:19.089Z"
     },
     {
       "coachaibleId": "coachaible-2963",
@@ -106,7 +106,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:10.478Z"
+      "scrapedAt": "2026-12-01T04:01:18.361Z"
     },
     {
       "coachaibleId": "coachaible-2962",
@@ -115,7 +115,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:10.051Z"
+      "scrapedAt": "2026-12-01T04:01:17.817Z"
     },
     {
       "coachaibleId": "coachaible-2956",
@@ -124,16 +124,16 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:09.658Z"
+      "scrapedAt": "2026-12-01T04:01:17.183Z"
     },
     {
       "coachaibleId": "coachaible-2940",
       "position": null,
       "totalCompetitors": null,
       "fleet": null,
-      "externalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVXl6X0Jkblo4U21hbDdGeVd5ejhLRG5HVHBmM2l3NTNfZ0pqMFp3aXE4akUybEdsWi0tSG1PQUZWZ1BvSFdBZVlfSEN1cXROdU5vY3JDa05jcWN3LU41dF82VV9zRTVSbTd2YXYwVm44RVd0OEJjZUF2VGZYYWx0aDR0aWdWMDlRQ1E?oc=5",
-      "source": "news.google.com",
-      "scrapedAt": "2026-11-29T21:25:09.211Z"
+      "externalUrl": null,
+      "source": null,
+      "scrapedAt": "2026-12-01T04:01:16.486Z"
     },
     {
       "coachaibleId": "coachaible-294",
@@ -151,7 +151,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:07.583Z"
+      "scrapedAt": "2026-12-01T04:01:15.768Z"
     },
     {
       "coachaibleId": "coachaible-2910",
@@ -160,7 +160,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:07.152Z"
+      "scrapedAt": "2026-12-01T04:01:15.095Z"
     },
     {
       "coachaibleId": "coachaible-2890",
@@ -169,7 +169,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:06.929Z"
+      "scrapedAt": "2026-12-01T04:01:14.845Z"
     },
     {
       "coachaibleId": "coachaible-2875",
@@ -212,9 +212,9 @@
       "position": null,
       "totalCompetitors": null,
       "fleet": null,
-      "externalUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXBiYkpsUVpQQzctVGtpb0xEbFhyZGdEYi14bEhkODZvZ3ZuRlh1ZlNycV91SF9nc245M2NwMG5FaXZicDl3ekJjbzJYRGFaaERDVVVrcS1zUVRZQi05MWxJYjY0WEVrbjEzLVhNNGwtSXVkZzJTTHpKM0V1MU5OdHRJU2xkaUQ0ZGVN?oc=5",
+      "externalUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNC1sNE5YQzNteUlLUlZPeng3Mm5kSTJuWlM1clloTUUxbmIwNm5NenVZTUNDQ1EyMlNHLUlEbXREUnVyOTRXd3hkYi1DcVhGX1k5SGhIQXpJeElTRk5QcUtlZ2ZYQ1ZmRWtGR09mUFlldTlBc3lxOE9FcDN1eEVpSmJ1Y2RKNWZXU3lnazJMQ3JJUWJUZjZab0V0N3N6cUFjV0YxakZHR0szWnVxRng0?oc=5",
       "source": "news.google.com",
-      "scrapedAt": "2026-11-29T21:25:15.712Z"
+      "scrapedAt": "2026-12-01T04:01:26.482Z"
     },
     {
       "coachaibleId": "coachaible-2862",
@@ -223,7 +223,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:14.466Z"
+      "scrapedAt": "2026-12-01T04:01:23.877Z"
     },
     {
       "coachaibleId": "coachaible-2856",
@@ -232,7 +232,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:14.000Z"
+      "scrapedAt": "2026-12-01T04:01:23.161Z"
     },
     {
       "coachaibleId": "coachaible-2847",
@@ -241,7 +241,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:13.561Z"
+      "scrapedAt": "2026-12-01T04:01:22.655Z"
     },
     {
       "coachaibleId": "coachaible-2842",
@@ -250,7 +250,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:13.158Z"
+      "scrapedAt": "2026-12-01T04:01:22.006Z"
     },
     {
       "coachaibleId": "coachaible-2835",
@@ -259,7 +259,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:12.922Z"
+      "scrapedAt": "2026-12-01T04:01:21.514Z"
     },
     {
       "coachaibleId": "coachaible-2828",
@@ -268,7 +268,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:12.439Z"
+      "scrapedAt": "2026-12-01T04:01:20.999Z"
     },
     {
       "coachaibleId": "coachaible-2808",
@@ -277,7 +277,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:12.197Z"
+      "scrapedAt": "2026-12-01T04:01:20.694Z"
     },
     {
       "coachaibleId": "coachaible-2794",
@@ -286,7 +286,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:11.737Z"
+      "scrapedAt": "2026-12-01T04:01:20.243Z"
     },
     {
       "coachaibleId": "coachaible-2790",
@@ -295,16 +295,16 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:11.312Z"
+      "scrapedAt": "2026-12-01T04:01:19.581Z"
     },
     {
       "coachaibleId": "coachaible-2778",
       "position": null,
       "totalCompetitors": null,
       "fleet": null,
-      "externalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxNEE4TkRpM2hmS1VFUWlmN3FubXNWQVE1d09ZQ0hObEQweTRESERHOUltVjlvbl9DcjZXdDV4Ql9Ha1dNLUVlOGVoRVRtRG1VSUYwNkstd1Y4WWFhcWc2d2dFX1JrTk9DVkI3QzZOREdxb2tyd2ljRnVR?oc=5",
+      "externalUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LWGR1Tmp1ZFpHWm1HVnp4eDZSQWpNci14M3p0V0JHYmhJeU5xZ3Y3VkNSUmF1LW9PUl8wbUk1V1liNm9HMkROZ1YxS2RsUzNNak00YWd0SmJOSzJ3STRLRWFzQmh0Y1B3SVZiZUZPb1YyaFNxLUlJ?oc=5",
       "source": "news.google.com",
-      "scrapedAt": "2026-11-29T21:25:17.615Z"
+      "scrapedAt": "2026-12-01T04:01:29.332Z"
     },
     {
       "coachaibleId": "coachaible-2776",
@@ -313,7 +313,7 @@
       "fleet": null,
       "externalUrl": null,
       "source": null,
-      "scrapedAt": "2026-11-29T21:25:16.237Z"
+      "scrapedAt": "2026-12-01T04:01:27.233Z"
     },
     {
       "coachaibleId": "coachaible-275",

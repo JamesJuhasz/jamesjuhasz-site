@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "publication": "Powerboat.World",
+      "articleTitle": "Canada's James Juhasz races on Port Phillip on Day 1, finishing second overall in the ILCA 7 fleet on the opening day of the 2026 Performance Sailcraft ILCA Victorian State Championships - Powerboat.World",
+      "publishedAt": "2026-12-05",
+      "externalUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KazRFU1VmVERHZXZXdzlGX094UmxiVXFDQ1NIQWU3Qm9LNzAxd0hHTW90RDRMVWQ3UEJlOV9UamhEUjNhMXNibEphdm0?oc=5",
+      "excerpt": "Canada's James Juhasz races on Port Phillip on Day 1, finishing second overall in the ILCA 7 fleet on the opening day of the 2026 Performance Sailcraft ILCA Victorian State Championships Powerboat.World",
+      "discoveredAt": "2026-12-08T02:47:36.721Z"
+    },
+    {
       "publication": "Mysailing",
       "articleTitle": "Victorian states wrap up as Melbourne’s ILCA summer begins - Mysailing",
       "publishedAt": "2026-11-23",
@@ -4978,6 +4986,7 @@
     "https://www.sail-world.com/news/302048/?source=rss",
     "https://www.sail-world.com/news/302052/?source=rss",
     "https://www.sail-world.com/news/302053/?source=rss",
+    "https://www.sail-world.com/news/302054/?source=rss",
     "https://www.sail-world.com/news/302055/?source=rss",
     "https://www.sail-world.com/news/302056/?source=rss",
     "https://www.sail-world.com/news/302057/?source=rss",
@@ -4998,6 +5007,25 @@
     "https://www.sail-world.com/news/302077/?source=rss",
     "https://www.sail-world.com/news/302078/?source=rss",
     "https://www.sail-world.com/news/302080/?source=rss",
+    "https://www.sail-world.com/news/302083/?source=rss",
+    "https://www.sail-world.com/news/302084/?source=rss",
+    "https://www.sail-world.com/news/302087/?source=rss",
+    "https://www.sail-world.com/news/302088/?source=rss",
+    "https://www.sail-world.com/news/302089/?source=rss",
+    "https://www.sail-world.com/news/302090/?source=rss",
+    "https://www.sail-world.com/news/302091/?source=rss",
+    "https://www.sail-world.com/news/302092/?source=rss",
+    "https://www.sail-world.com/news/302093/?source=rss",
+    "https://www.sail-world.com/news/302094/?source=rss",
+    "https://www.sail-world.com/news/302096/?source=rss",
+    "https://www.sail-world.com/news/302097/?source=rss",
+    "https://www.sail-world.com/news/302100/?source=rss",
+    "https://www.sail-world.com/news/302101/?source=rss",
+    "https://www.sail-world.com/news/302102/?source=rss",
+    "https://www.sail-world.com/news/302103/?source=rss",
+    "https://www.sail-world.com/news/302104/?source=rss",
+    "https://www.sail-world.com/news/302107/?source=rss",
+    "https://www.sail-world.com/news/302108/?source=rss",
     "https://www.sailing.ca/2025-sail-canada-sail-central-championships-at-hudson-yacht-club-fruitbowl-regatta-win-sail-canadas-regatta-of-the-year-award/",
     "https://www.sailing.ca/2026-call-for-nominations-to-the-sail-canada-board-of-directors/",
     "https://www.sailing.ca/2026-canadian-sailing-hall-of-fame-inductees-announced/",
@@ -5031,6 +5059,7 @@
     "https://www.sailing.ca/kingston-to-celebrate-the-50th-anniversary-of-hosting-the-sailing-competition-at-the-montreal-1976-games/",
     "https://www.sailing.ca/kingston-to-host-a-sailing-country-qualification-competition-for-the-lima-2027-pan-american-games/",
     "https://www.sailing.ca/kingston-to-host-a-sailing-qualification-competition-in-ilca-for-the-lima-2027-pan-american-games/",
+    "https://www.sailing.ca/madeleine-palfreeman-receives-sail-canada-race-officer-emeritus-recognition/",
     "https://www.sailing.ca/madeline-gillis-and-galen-richardson-win-sail-canadas-marvin-mcdill-memorial-award/",
     "https://www.sailing.ca/michael-egberts-and-catherine-kierans-selected-to-represent-canada-at-the-2026-offshore-double-handed-world-championship/",
     "https://www.sailing.ca/montreal-1976-torch-to-return-to-kingston-in-a-parade-set-for-tuesday-august-11/",
@@ -5909,6 +5938,15 @@
     "https://www.sailingscuttlebutt.com/2026/12/03/golden-globe-surviving-southern-storms/",
     "https://www.sailingscuttlebutt.com/2026/12/03/inside-ac-teams-are-already-behind/",
     "https://www.sailingscuttlebutt.com/2026/12/04/americas-cup-legal-dispute-resolved/",
-    "https://www.sailingscuttlebutt.com/2026/12/04/behind-the-scenes-december-2026/"
+    "https://www.sailingscuttlebutt.com/2026/12/04/behind-the-scenes-december-2026/",
+    "https://www.sailingscuttlebutt.com/2026/12/04/marine-apps-to-stay-safe-at-sea/",
+    "https://www.sailingscuttlebutt.com/2026/12/04/quiet-build-up-for-the-ocean-race/",
+    "https://www.sailingscuttlebutt.com/2026/12/05/a1r-pride-professionalism-ambition/",
+    "https://www.sailingscuttlebutt.com/2026/12/05/sixteen-teams-remain-in-ssl-gold-cup/",
+    "https://www.sailingscuttlebutt.com/2026/12/06/is-the-ocean-race-on-its-last-lap/",
+    "https://www.sailingscuttlebutt.com/2026/12/06/this-winter-could-be-different/",
+    "https://www.sailingscuttlebutt.com/2026/12/07/game-time-for-2026-youth-worlds/",
+    "https://www.sailingscuttlebutt.com/2026/12/07/so-you-want-to-be-a-sailing-coach/",
+    "https://www.sailingscuttlebutt.com/2026/12/07/wayne-kocher-way-ahead-of-his-time/"
   ]
 }
